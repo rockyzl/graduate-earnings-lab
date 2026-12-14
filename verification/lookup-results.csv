@@ -1,0 +1,5 @@
+state,cipcode,grad_cohort,grad_cohort_years,status,status_y5_earnings,y5_p25_earnings,y5_p50_earnings,y5_p75_earnings
+CO,10,2016,3,suppressed,5,,,
+CO,99,2016,,not_found,,,,
+IL,11,2016,3,published,1,74812,104778,150048
+IL,11,2019,3,unavailable,-1,,,

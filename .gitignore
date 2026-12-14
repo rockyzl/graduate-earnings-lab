@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+staging/
+run.csv
+run.json
+cloud-verification-*/
+*.log
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+.DS_Store

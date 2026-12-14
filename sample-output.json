@@ -1,0 +1,62 @@
+[
+  {
+    "request": "GET /v1/earnings?state=IL&cipcode=11&grad_cohort=2016",
+    "http_status": 200,
+    "body": {
+      "explanation": "For this cohort, median annual earnings five years after graduation were $104,778. The middle half ranged from $74,812 to $150,048 in 2023 dollars.",
+      "result": {
+        "cipcode": "11",
+        "grad_cohort": "2016",
+        "grad_cohort_years": 3,
+        "state": "IL",
+        "status": "published",
+        "status_y5_earnings": "1",
+        "y5_p25_earnings": 74812,
+        "y5_p50_earnings": 104778,
+        "y5_p75_earnings": 150048
+      },
+      "scope": "Historical earnings for cohorts at participating institutions.",
+      "source": "U.S. Census Bureau PSEO 2026Q2"
+    }
+  },
+  {
+    "request": "GET /v1/earnings?state=IL&cipcode=11&grad_cohort=2019",
+    "http_status": 200,
+    "body": {
+      "explanation": "Census did not publish a fifth-year estimate for this cohort.",
+      "result": {
+        "cipcode": "11",
+        "grad_cohort": "2019",
+        "grad_cohort_years": 3,
+        "state": "IL",
+        "status": "unavailable",
+        "status_y5_earnings": "-1",
+        "y5_p25_earnings": null,
+        "y5_p50_earnings": null,
+        "y5_p75_earnings": null
+      },
+      "scope": "Historical earnings for cohorts at participating institutions.",
+      "source": "U.S. Census Bureau PSEO 2026Q2"
+    }
+  },
+  {
+    "request": "GET /v1/earnings?state=CO&cipcode=10&grad_cohort=2016",
+    "http_status": 200,
+    "body": {
+      "explanation": "Census suppressed the estimate for this cohort.",
+      "result": {
+        "cipcode": "10",
+        "grad_cohort": "2016",
+        "grad_cohort_years": 3,
+        "state": "CO",
+        "status": "suppressed",
+        "status_y5_earnings": "5",
+        "y5_p25_earnings": null,
+        "y5_p50_earnings": null,
+        "y5_p75_earnings": null
+      },
+      "scope": "Historical earnings for cohorts at participating institutions.",
+      "source": "U.S. Census Bureau PSEO 2026Q2"
+    }
+  }
+]

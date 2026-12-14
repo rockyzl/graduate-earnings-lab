@@ -1,0 +1,25 @@
+python -B lab.py verify
+Source checksums and all 74,524 raw rows verified
+Python mirror and SQLite-adapted cohort SQL each match all 425 audited groups
+CO published: 168, suppressed: 1, unavailable: 29
+IL published: 190, suppressed: 5, unavailable: 32
+
+python -B lab.py compare verification/bigquery-results.csv
+Compared export with all 425 audited groups: zero discrepancies
+
+python -B -m unittest -v
+test_invalid_and_duplicate_codes_rejected (test_lab.ApiTests.test_invalid_and_duplicate_codes_rejected) ... ok
+test_loopback_and_read_only (test_lab.ApiTests.test_loopback_and_read_only) ... ok
+test_published_and_refusal_responses (test_lab.ApiTests.test_published_and_refusal_responses) ... ok
+test_wrong_amount_never_leaves_api (test_lab.ApiTests.test_wrong_amount_never_leaves_api) ... ok
+test_wrong_explanation_never_leaves_api (test_lab.ApiTests.test_wrong_explanation_never_leaves_api) ... ok
+test_all_explanations_use_only_audited_currency_values (test_lab.EarningsTests.test_all_explanations_use_only_audited_currency_values) ... ok
+test_all_source_rows_match_audit (test_lab.EarningsTests.test_all_source_rows_match_audit) ... ok
+test_google_sql_fixture_is_current_and_matches_local_execution (test_lab.EarningsTests.test_google_sql_fixture_is_current_and_matches_local_execution) ... ok
+test_injected_text_or_structured_figures_are_rejected (test_lab.EarningsTests.test_injected_text_or_structured_figures_are_rejected) ... ok
+test_refused_records_reject_injected_figures (test_lab.EarningsTests.test_refused_records_reject_injected_figures) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.339s
+
+OK
